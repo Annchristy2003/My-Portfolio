@@ -1,0 +1,81 @@
+
+
+
+
+
+
+
+h1{
+    color: #fff;
+}
+.home{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+}
+
+.home>.right{
+    height: 500px;
+    width: 500px;
+    overflow: hidden;
+    border-radius: 50%;
+    border: 5px solid rgb(120, 209, 136);
+}
+img{
+    margin-top: -200px;
+    margin-left: -170px
+}
+.logos{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-top: 600px;
+    img{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    margin-left: 18px;
+
+
+}
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* .project-card{
+    border: 4px solid #0F5C4B;
+    border-radius: 20px;
+    height: 70vh;
+}
+.project-card h3{
+    text-align: center;
+    font-family: 'Roboto Flex',sans-serif;
+    font-size: 1.5rem;
+}
+.project-card p{
+    text-align: justify;
+    margin-top: 10px;
+    padding: 10px;
+}
+.project-card span{
+    padding: 10px;
+}
+.project-card .tags{
+    text-align: center;
+    
+}
+.project-card span::before{
+    content: "▪️";
+} */
